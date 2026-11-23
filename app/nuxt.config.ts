@@ -11,11 +11,13 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: 'en' },
       link: [
-        { href: '/favicon.svg', rel: 'icon', type: 'image/svg+xml' },
-        { href: '/favicon.png', rel: 'icon', type: 'image/png' },
+        { href: '/pwa-192x192.png', rel: 'icon', sizes: '192x192', type: 'image/png' },
+        { href: '/favicon.svg', rel: 'icon', sizes: 'any', type: 'image/svg+xml' },
+        { href: '/apple-touch-icon.png', rel: 'apple-touch-icon', sizes: '180x180' },
         { href: 'https://finapp.ilko.me/', rel: 'canonical' },
       ],
       meta: [
+        { content: '#171717', key: 'theme-color', name: 'theme-color' },
         { content: 'Open-source personal finance app. Track expenses, manage wallets, and analyze your spending. Works offline, syncs across devices.', name: 'description' },
         { content: 'Personal Finance Manager', property: 'og:title' },
         { content: 'Your money, your control - anywhere, anytime. Track expenses, manage wallets, analyze spending. Works offline, syncs across devices.', property: 'og:description' },
@@ -175,18 +177,15 @@ export default defineNuxtConfig({
         src: 'pwa-512x512.png',
         type: 'image/png',
       }, {
-        purpose: 'any',
-        sizes: '512x512',
-        src: 'pwa-512x512.png',
-        type: 'image/png',
-      }, {
         purpose: 'maskable',
-        sizes: '192x192',
-        src: 'pwa-192x192.png',
+        sizes: '512x512',
+        src: 'pwa-maskable-512x512.png',
         type: 'image/png',
       }],
       id: '/',
+      lang: 'en',
       name: 'Finapp',
+      scope: '/',
       screenshots: [{
         form_factor: 'wide',
         sizes: '1920x1080',

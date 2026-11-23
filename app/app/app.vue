@@ -29,10 +29,6 @@ useHead({
   htmlAttrs: {
     lang: useI18n().locale.value,
   },
-  link: [
-    { href: '/favicon.png', rel: 'icon', type: 'image/png' },
-    { href: '/favicon.svg', rel: 'icon', type: 'image/svg+xml' },
-  ],
   meta: [
     { charset: 'utf-8' },
     { content: 'width=device-width, initial-scale=1, viewport-fit=cover', name: 'viewport' },
